@@ -1,0 +1,2 @@
+# API Integradora U1 – dependencias reproducibles
+fastapi[standard]>=0.115.0
